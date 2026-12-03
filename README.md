@@ -10,19 +10,40 @@
 
 This repository holds the **ready-to-run build** of the editor. Download it and start it. There is nothing to compile and no packages to install.
 
-## Start it (Windows)
+## Quick start (Windows, about 1 minute)
 
-1. Click **Code → Download ZIP** at the top of this page, or download the zip from **[Releases](../../releases/latest)**.
-2. Unzip it anywhere.
-3. Double-click **`start.bat`**.
+| Step | What to do | What you should see |
+|---|---|---|
+| **1. Download** | Open **[Releases → latest](../../releases/latest)** and click the file **`keyframe-studio-….zip`** under *Assets*. | A zip of about 2 MB in your Downloads folder. |
+| **2. Unzip** | Right-click the zip → **Extract All…** → **Extract**. | A folder that contains **`keyframe-studio`**. Do not run anything from inside the zip itself. |
+| **3. Start** | Open the **`keyframe-studio`** folder and double-click **`start.bat`**. | A black window opens, then the editor opens in your browser at **http://127.0.0.1:4173/**. |
+| **4. Use it** | Leave the black window open while you work. | The editor runs as long as that window is open. |
+| **5. Stop** | Close the black window. | The editor stops. Your work is kept in the browser for next time. |
 
-The browser opens the editor at **http://127.0.0.1:4173/**. Keep the black window open while you use it; close it to stop the editor.
+**If Windows shows a warning** ("Windows protected your PC" or "Open File – Security Warning"): click **More info → Run anyway**, or **Run**. Windows shows this for scripts downloaded from the internet; `start.bat` only starts the local editor.
 
-- If Node.js 18 or newer is already on the computer, `start.bat` uses it.
-- If not, the first start downloads a portable Node.js (about 30 MB) into this folder's `runtime` folder and checks it against the official checksum. Nothing is installed on the computer and no admin rights are needed.
-- If port 4173 is taken, the next free port is used. The window shows the address.
+**The first start may take a little longer** when Node.js 18+ is not on the computer: it downloads a portable Node.js (about 30 MB) into this folder's `runtime` folder and checks it against the official checksum. Nothing is installed on the computer and no admin rights are needed. Later starts are instant.
 
-**macOS / Linux:** install [Node.js](https://nodejs.org) 18 or newer, then run `./start.sh`.
+**The browser did not open?** Copy the address shown in the black window (usually `http://127.0.0.1:4173/`) into Chrome or Edge. If port 4173 is taken, the window shows the next free port it used.
+
+**Keep your work:** projects are saved automatically in this browser only. To keep a project or send it to someone, use **File → Export** and save the file.
+
+**macOS / Linux:** install [Node.js](https://nodejs.org) 18 or newer, then run `./start.sh` in the unzipped folder.
+
+<details>
+<summary><b>Türkçe hızlı başlangıç</b></summary>
+
+1. **[Releases → latest](../../releases/latest)** sayfasında *Assets* altındaki **`keyframe-studio-….zip`** dosyasını indir.
+2. Zip'e sağ tıkla → **Tümünü ayıkla** → **Ayıkla**. Zip'in içinden çalıştırma, önce çıkar.
+3. Çıkan klasörün içindeki **`keyframe-studio`** klasöründe **`start.bat`**'a çift tıkla. Editör tarayıcıda **http://127.0.0.1:4173/** adresinde açılır.
+4. Çalışırken siyah pencereyi açık bırak; kapatınca editör durur.
+
+- Windows uyarı verirse (**"Windows bilgisayarınızı korudu"** ya da **"Güvenlik uyarısı"**): **Ek bilgi → Yine de çalıştır** ya da **Çalıştır**.
+- Bilgisayarda Node.js yoksa ilk açılış biraz sürer (yaklaşık 30 MB taşınabilir Node indirilir, kurulum ve yönetici izni gerekmez).
+- Tarayıcı açılmazsa siyah penceredeki adresi Chrome ya da Edge'e yapıştır.
+- Çalışmaların sadece bu tarayıcıda saklanır. Saklamak ya da birine göndermek için **File → Export** ile dosyaya kaydet.
+
+</details>
 
 ### Options
 
