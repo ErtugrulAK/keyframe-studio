@@ -30,20 +30,6 @@ This repository holds the **ready-to-run build** of the editor. Download it and 
 
 **macOS / Linux:** install [Node.js](https://nodejs.org) 18 or newer, then run `./start.sh` in the unzipped folder.
 
-<details>
-<summary><b>Türkçe hızlı başlangıç</b></summary>
-
-1. **[Releases → latest](../../releases/latest)** sayfasında *Assets* altındaki **`keyframe-studio-….zip`** dosyasını indir.
-2. Zip'e sağ tıkla → **Tümünü ayıkla** → **Ayıkla**. Zip'in içinden çalıştırma, önce çıkar.
-3. Çıkan klasörün içindeki **`keyframe-studio`** klasöründe **`start.bat`**'a çift tıkla. Editör tarayıcıda **http://127.0.0.1:4173/** adresinde açılır.
-4. Çalışırken siyah pencereyi açık bırak; kapatınca editör durur.
-
-- Windows uyarı verirse (**"Windows bilgisayarınızı korudu"** ya da **"Güvenlik uyarısı"**): **Ek bilgi → Yine de çalıştır** ya da **Çalıştır**.
-- Bilgisayarda Node.js yoksa ilk açılış biraz sürer (yaklaşık 30 MB taşınabilir Node indirilir, kurulum ve yönetici izni gerekmez).
-- Tarayıcı açılmazsa siyah penceredeki adresi Chrome ya da Edge'e yapıştır.
-- Çalışmaların sadece bu tarayıcıda saklanır. Saklamak ya da birine göndermek için **File → Export** ile dosyaya kaydet.
-
-</details>
 
 ### Options
 
