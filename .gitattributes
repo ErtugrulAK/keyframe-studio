@@ -3,3 +3,5 @@
 *.sh text eol=lf
 # The built app is shipped byte for byte.
 app/** -text
+# README pictures stay on GitHub; the download zip carries only the app.
+docs/ export-ignore
