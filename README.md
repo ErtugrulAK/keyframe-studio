@@ -5,7 +5,7 @@
 **A 2D keyframe and motion-design editor that runs in your browser.**<br>
 Draw, mask and animate vector scenes, then export them as broadcast graphics (OGraf), animated GIFs or project files.
 
-[![Download](https://img.shields.io/github/v/release/ErtugrulAK/keyframe-studio?include_prereleases&label=download&color=35c8b0)](../../releases/latest)
+[![Download](https://img.shields.io/github/v/release/ErtugrulAK/keyframe-studio?include_prereleases&label=download&color=35c8b0)](../../releases)
 [![Windows](https://img.shields.io/badge/Windows-double--click%20start.bat-0078D4?logo=windows&logoColor=white)](#-quick-start-windows-about-1-minute)
 [![macOS / Linux](https://img.shields.io/badge/macOS%20%7C%20Linux-./start.sh-555?logo=linux&logoColor=white)](#macos--linux)
 [![No install](https://img.shields.io/badge/install-nothing-2ea44f)](#-quick-start-windows-about-1-minute)
@@ -25,7 +25,7 @@ This repository holds the **ready-to-run build** of the editor. Download it and 
 
 | Step | What to do | What you should see |
 |---|---|---|
-| **1. Download** | Open **[Releases → latest](../../releases/latest)** and click the file **`keyframe-studio-….zip`** under *Assets*. | A zip of about 2 MB in your Downloads folder. |
+| **1. Download** | Open **[Releases](../../releases)** and, under the newest release at the top, click the file **`keyframe-studio-….zip`** under *Assets*. | A zip of about 2 MB in your Downloads folder. |
 | **2. Unzip** | Right-click the zip → **Extract All…** → **Extract**. | A folder that contains **`keyframe-studio`**. Do not run anything from inside the zip itself. |
 | **3. Start** | Open the **`keyframe-studio`** folder and double-click **`start.bat`**. | A black window opens, then the editor opens in your browser at **http://127.0.0.1:4173/**. |
 | **4. Use it** | Leave the black window open while you work. | The editor runs as long as that window is open. |
