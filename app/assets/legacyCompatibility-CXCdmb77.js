@@ -1,4 +1,4 @@
-import{f as e}from"./index-fARXoZfP.js";import{a as t,i as n,n as r,r as i,t as a}from"./embeddedImage-BQt_PsI5.js";var o=`/assets/PlayfairDisplay-TAkk4TxC.ttf`,s=`/assets/latin-Dx4kXJAl.woff2`,c=`/assets/latin-ext-DO1Apj_S.woff2`,l=`Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter) Inter-Italic[opsz,wght].ttf: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+import{f as e}from"./index-CbXDYxFG.js";import{a as t,i as n,n as r,r as i,t as a}from"./embeddedImage-BQt_PsI5.js";var o=`/assets/PlayfairDisplay-TAkk4TxC.ttf`,s=`/assets/latin-Dx4kXJAl.woff2`,c=`/assets/latin-ext-DO1Apj_S.woff2`,l=`Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter) Inter-Italic[opsz,wght].ttf: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
