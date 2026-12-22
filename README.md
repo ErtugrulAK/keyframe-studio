@@ -3,7 +3,7 @@
 # 🎬 Keyframe Studio
 
 **A 2D keyframe and motion-design editor that runs in your browser.**<br>
-Draw, mask and animate vector scenes, then export them as broadcast graphics (OGraf), animated GIFs or project files.
+Draw, mask and animate vector scenes, then export them as broadcast graphics (OGraf), animated GIFs, PNG sequences, WebM videos or project files.
 
 [![Download](https://img.shields.io/github/v/release/ErtugrulAK/keyframe-studio?include_prereleases&label=download&color=35c8b0)](../../releases)
 [![Windows](https://img.shields.io/badge/Windows-double--click%20start.bat-0078D4?logo=windows&logoColor=white)](#-quick-start-windows-about-1-minute)
@@ -76,7 +76,7 @@ On a network address, the browser turns off a few features (keeping imported med
 |:---:|:---:|:---:|
 | 🎞️ **Keyframe animation**<br><sub>Position, rotation, scale, opacity, Trim Path; bezier easing per segment; play forward or in reverse</sub> | 🎭 **Masks & Track Matte**<br><sub>Draw masks on the canvas, cut holes, use any layer as a matte</sub> | ✏️ **Vector paths**<br><sub>Pen tool, editable paths, corner ↔ smooth points with handles</sub> |
 | 📈 **Motion curves**<br><sub>Curve editor, value and speed graphs, presets, paste CSS easing</sub> | 🧩 **Layers & groups**<br><sub>Parenting, locks, Boolean operations, Shape to Path</sub> | 📡 **Broadcast mode**<br><sub>A live director panel that plays sequences with IN/OUT motion</sub> |
-| 📦 **OGraf export**<br><sub>Web-standard broadcast graphics packages, checked per layer first; multi-step graphics from timeline step markers</sub> | 🖼️ **Animated GIF**<br><sub>Frame-exact export with a built-in encoder</sub> | 📱 **Any screen**<br><sub>Desktop, half-screen windows, tablets and phones</sub> |
+| 📦 **OGraf export**<br><sub>Web-standard broadcast graphics packages, checked per layer first; multi-step graphics from timeline step markers</sub> | 🖼️ **GIF, PNG & WebM**<br><sub>Frame-exact animated GIF, transparent PNG sequence or WebM video</sub> | 📱 **Any screen**<br><sub>Desktop, half-screen windows, tablets and phones</sub> |
 | 🧲 **Layout modifiers**<br><sub>Auto Size, Text Box, Auto Follow, Look At, Justify, Repeater: lower thirds that fit their text</sub> | 🎚️ **Keyed mattes**<br><sub>Track Matte feather, strength and gradient angle keyframed like any property</sub> | 🧰 **Ready-made graphics**<br><sub>New from Template: lower third, corner bug, scoreboard, title card</sub> |
 | 🛤️ **Motion paths**<br><sub>A layer follows a drawn path and turns with the direction of travel</sub> | ✨ **Layer effects**<br><sub>Drop shadow, glow, blur and blend modes, in the editor and in every export</sub> | 🔷 **Shape keyframes**<br><sub>Key a path's outline and it morphs between keys</sub> |
 | 🎛️ **Operator controls**<br><sub>Counters, toggles, swappable images and presets an operator changes live in the OGraf graphic</sub> | 🎥 **Video layers**<br><sub>A video file or link plays on the stage and follows the timeline</sub> | 🕘 **Named history**<br><sub>Every undo step listed by name; jump back to any of them</sub> |
